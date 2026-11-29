@@ -66,10 +66,6 @@ Build outputs in `dist\` (and copies `SafeScope.exe`, `SafeScope-Launcher.exe`, 
 
 The build script applies `assets/safescope.ico` as the EXE icon and bundles it for the window icon at runtime.
 
-## GitHub publishing note
-
-This repository includes built Windows executables in the project root for convenience: `SafeScope.exe`, `SafeScope-Launcher.exe`, and `uninstall.exe`. You can also attach them to GitHub Releases when publishing a version.
-
 ## Analysis endpoint configuration
 
 SafeScope expects a chat-completions compatible endpoint (URL ending with `/chat/completions`).
@@ -90,8 +86,8 @@ Default example in app: `qwen/qwen-2.5-7b-instruct:free` via OpenRouter (free ti
 
 ## Credits
 
-- Icon artwork/authorship: **null studio**
-- Build/package credit: **opco**
+- Icon artwork/authorship: **OPCO**
+- Build/package credit: **null studio**
 
 ## Disclaimer
 
